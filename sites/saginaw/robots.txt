@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://weeklypoolservicesaginaw.com/sitemap.xml

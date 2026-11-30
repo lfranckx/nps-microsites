@@ -1,0 +1,234 @@
+{
+  "shared": {
+    "brand": "Noah's Pool Service",
+    "mainSite": "https://noahspoolservice.com",
+    "defaultPhone": "817-269-4520",
+    "hubspotPortalId": "243989537",
+    "hubspotRegion": "na1",
+    "hubspotFormId": "",
+    "ga4Id": "",
+    "googleReviewsUrl": "https://www.google.com/search?q=Noah%27s+Pool+Service+Southlake+TX+reviews",
+    "address": {
+      "locality": "Southlake",
+      "region": "TX",
+      "country": "US"
+    }
+  },
+  "sites": [
+    {
+      "slug": "hurst",
+      "city": "Hurst",
+      "domain": "hurstpoolservice.com",
+      "phone": "",
+      "county": "Tarrant County",
+      "mainSitePage": "https://noahspoolservice.com/weekly-pool-service-hurst/",
+      "nearby": [
+        "Bedford",
+        "Euless",
+        "North Richland Hills",
+        "Colleyville"
+      ],
+      "metaDescription": "Weekly pool service in Hurst, TX from Noah's Pool Service. Cleaning, chemicals and equipment checks every week, with fast satellite-imagery quotes.",
+      "intro": "Hurst sits right in the middle of the mid-cities, and that's where Noah's has run weekly routes for years. If you've got an in-ground pool off Precinct Line Road, near North East Mall or anywhere between Highway 183 and Loop 820, there's a good chance one of our techs is already on your street every week.",
+      "body": [
+        "Most Hurst neighborhoods were built with mature trees, which is great for shade and rough on a pool. Oak and pecan leaves drop most of the year, sink fast, and stain plaster if they sit. Weekly service means someone is skimming, emptying baskets and brushing before that debris has time to turn into a chemistry problem.",
+        "North Texas summers push water temperatures into the high 80s, and chlorine burns off quickly at that heat. We test and balance your water on every visit, so sanitizer, pH and alkalinity stay where they need to be. Algae doesn't get a head start between visits.",
+        "Getting started is simple. We look at your pool on satellite imagery, so most Hurst homeowners get a quote the same day without waiting for an in-person visit. From there you pick the plan that fits how hands-off you want to be."
+      ],
+      "faqs": [
+        {
+          "q": "Do you service pools in Hurst every week?",
+          "a": "Yes. Hurst is part of our regular mid-cities routes, along with Bedford, Euless and North Richland Hills, so your pool gets serviced on the same day each week."
+        },
+        {
+          "q": "How fast can I get a quote in Hurst?",
+          "a": "Usually the same day. We review your pool on satellite imagery to estimate size and layout, so you don't have to schedule an inspection to get a quote. Call 817-269-4520 or send the form."
+        }
+      ]
+    },
+    {
+      "slug": "trophy-club",
+      "city": "Trophy Club",
+      "domain": "weeklypoolservicetrophyclub.com",
+      "phone": "",
+      "county": "Denton County",
+      "mainSitePage": "https://noahspoolservice.com/weekly-pool-service-in-trophy-club-tx/",
+      "nearby": [
+        "Roanoke",
+        "Westlake",
+        "Southlake",
+        "Keller"
+      ],
+      "metaDescription": "Weekly pool service in Trophy Club, TX. Noah's Pool Service handles cleaning, water chemistry and equipment checks every week. Quotes from satellite imagery.",
+      "intro": "Trophy Club is a short drive up Highway 114 from our Southlake home base, and it's one of the towns we know best. Between the golf course homes, the newer builds and the streets closer to Lake Grapevine, a lot of Trophy Club backyards have a pool that deserves better than a weekend of DIY.",
+      "body": [
+        "Many Trophy Club pools are larger, with spas, water features or salt systems attached. That's more equipment to keep running and more surface area to keep clean. Our weekly visits cover the pump, filter and salt cell checks along with the cleaning, so small problems get caught before they turn into a repair bill.",
+        "Open lots and lake breezes blow in a lot of dust, grass and pollen. That debris feeds algae fast in Texas heat. Brushing walls, skimming, vacuuming and balancing chemistry every week keeps the water clear and stops stains before they set.",
+        "We quote from satellite imagery, so you get a price fast without anyone having to walk your backyard first. Most Trophy Club homeowners hear back the same day."
+      ],
+      "faqs": [
+        {
+          "q": "Do you take care of saltwater pools in Trophy Club?",
+          "a": "Yes. We check salt levels and the salt cell on our weekly visits and keep the water balanced so the cell lasts longer. Saltwater pools still need chemistry and cleaning every week."
+        },
+        {
+          "q": "Can you service my pool while I'm traveling?",
+          "a": "Yes. Weekly service runs whether you're home or not. Our techs only need gate access, and you get a consistent visit on the same day every week."
+        }
+      ]
+    },
+    {
+      "slug": "haslet",
+      "city": "Haslet",
+      "domain": "weeklypoolservicehaslet.com",
+      "phone": "",
+      "county": "Tarrant County",
+      "mainSitePage": "https://noahspoolservice.com/weekly-pool-service-in-haslet-tx/",
+      "nearby": [
+        "Keller",
+        "Roanoke",
+        "Saginaw",
+        "Northlake"
+      ],
+      "metaDescription": "Weekly pool service in Haslet, TX from Noah's Pool Service. Cleaning, chemistry and equipment checks on a set weekly schedule. Fast satellite quotes.",
+      "intro": "Haslet has grown fast around the Alliance corridor, and a lot of those new homes came with new pools. Noah's runs weekly service across far north Fort Worth, so Haslet homeowners get a set service day every week.",
+      "body": [
+        "Haslet lots tend to be bigger and more open than in the older mid-cities. That means more sun, more wind, and more dust and grass blowing into the water. In summer a pool out here can go from clear to cloudy in a few days if the chemistry slips. Weekly testing and balancing keeps it from getting that far.",
+        "New pools also have their own needs. Fresh plaster takes time to cure, and newer equipment works best when someone is watching filter pressure and circulation every week. We cover that on each visit, along with skimming, brushing, vacuuming and emptying the baskets.",
+        "We quote from satellite imagery, so you can get a price without scheduling a walkthrough. Pick a plan, and your pool goes onto our weekly Haslet route."
+      ],
+      "faqs": [
+        {
+          "q": "Is Haslet inside your service area?",
+          "a": "Yes. Haslet is part of our north Fort Worth routes, along with Keller, Roanoke, Saginaw and Northlake."
+        },
+        {
+          "q": "My pool is brand new. Should I start weekly service right away?",
+          "a": "Yes. The first months matter for a new pool's surface and equipment. Weekly testing and balancing keeps the chemistry steady while the plaster cures, and we flag any equipment issues early."
+        }
+      ]
+    },
+    {
+      "slug": "kennedale",
+      "city": "Kennedale",
+      "domain": "weeklypoolservicekennedale.com",
+      "phone": "",
+      "county": "Tarrant County",
+      "mainSitePage": "https://noahspoolservice.com/weekly-pool-service-in-kennedale-tx/",
+      "nearby": [
+        "Arlington",
+        "Mansfield",
+        "Fort Worth",
+        "Dalworthington Gardens"
+      ],
+      "metaDescription": "Weekly pool service in Kennedale, TX. Noah's Pool Service cleans, balances and checks your pool every week. Quotes from satellite imagery, often same day.",
+      "intro": "Kennedale is a small town between Fort Worth and Arlington, close to Lake Arlington and along US 287. It's the kind of place where people know their neighbors, and where a pool company that shows up when it says it will gets noticed. That's what Noah's weekly service is built on.",
+      "body": [
+        "A lot of Kennedale homes sit on larger lots with plenty of trees. Leaves, seed pods and pollen end up in the pool most of the year, and in Texas heat that debris turns into algae fast. Weekly skimming, brushing, vacuuming and basket cleaning keeps the water ahead of it.",
+        "Chemistry is the other half. Every visit we test and balance sanitizer, pH and alkalinity, and we check the pump and filter so circulation stays strong. Steady chemistry is also easier on your plaster and equipment over the years.",
+        "Quotes are quick. We review your pool on satellite imagery, so most Kennedale homeowners get a price the same day without an in-person visit."
+      ],
+      "faqs": [
+        {
+          "q": "Do you service pools in Kennedale every week?",
+          "a": "Yes. Kennedale is on our south Tarrant routes with Arlington, Mansfield and south Fort Worth, so your pool gets a set day each week."
+        },
+        {
+          "q": "What happens in winter?",
+          "a": "Pools still need care in winter, but less of it. We offer a bi-weekly winter option from December through February, then go back to weekly when the weather warms up."
+        }
+      ]
+    },
+    {
+      "slug": "burleson",
+      "city": "Burleson",
+      "domain": "weeklypoolserviceburleson.com",
+      "phone": "",
+      "county": "Johnson County",
+      "mainSitePage": "https://noahspoolservice.com/our-service-area/",
+      "nearby": [
+        "Fort Worth",
+        "Mansfield",
+        "Kennedale"
+      ],
+      "metaDescription": "Weekly pool service in Burleson, TX from Noah's Pool Service. Cleaning, water chemistry and equipment checks every week. Fast quotes from satellite imagery.",
+      "intro": "Burleson runs along I-35W just south of Fort Worth, and it has added a lot of new neighborhoods and backyard pools in the last few years. Noah's brings the same weekly service we've run across Fort Worth and the mid-cities for more than 25 years.",
+      "body": [
+        "Burleson backyards get the full force of a North Texas summer: long stretches of sun, hot wind and the occasional dust storm. That combination burns off chlorine quickly and blows debris straight into the water. Weekly visits keep both in check, with testing and balancing on every stop plus skimming, brushing and vacuuming.",
+        "If your pool came with the house, you may not know much about the equipment yet. Our techs check the pump, filter and any salt system each week and tell you when something needs attention. That way you're not finding out about a problem when the water turns green.",
+        "Getting a quote doesn't require a visit. We review your pool on satellite imagery and usually get back to Burleson homeowners the same day."
+      ],
+      "faqs": [
+        {
+          "q": "Do you really cover Burleson?",
+          "a": "Yes. Burleson is part of our service area south of Fort Worth. Call 817-269-4520 or send the form with your address, and we'll confirm your route day."
+        },
+        {
+          "q": "Do I need to be home for weekly service?",
+          "a": "No. Our techs only need gate access. Your pool gets serviced on the same day every week whether you're home or not."
+        }
+      ]
+    },
+    {
+      "slug": "midlothian",
+      "city": "Midlothian",
+      "domain": "weeklypoolservicemidlothian.com",
+      "phone": "",
+      "county": "Ellis County",
+      "mainSitePage": "https://noahspoolservice.com/our-service-area/",
+      "nearby": [
+        "Mansfield",
+        "Burleson",
+        "Kennedale"
+      ],
+      "metaDescription": "Weekly pool service in Midlothian, TX. Noah's Pool Service handles cleaning, chemistry and equipment checks every week. Quotes from satellite imagery.",
+      "intro": "Midlothian has grown quickly along US 67 and US 287, with new subdivisions and plenty of backyard pools to go with them. Noah's Pool Service now runs weekly routes here, with the same program we've used for Fort Worth-area homeowners for more than 25 years.",
+      "body": [
+        "Out here, open land means wind, and wind means dust, grass and pollen in the pool. Add the heat of a Texas summer and you have the setup for algae. Weekly skimming, brushing and vacuuming, with water testing and balancing on every visit, keeps the pool clear instead of catching up after it turns.",
+        "A lot of Midlothian pools are new, and new pools need steady chemistry while the surface cures. We also watch filter pressure, pump performance and salt cells each week, so equipment problems show up early.",
+        "We quote from satellite imagery, so you don't have to wait for someone to come out. Most homeowners get a price the same day."
+      ],
+      "faqs": [
+        {
+          "q": "Do you service pools in Midlothian?",
+          "a": "Yes. Midlothian is part of our service area south of Fort Worth. Send your address through the form or call 817-269-4520, and we'll confirm your service day."
+        },
+        {
+          "q": "What's included in a weekly visit?",
+          "a": "Skimming, brushing walls and steps, vacuuming, emptying skimmer and pump baskets, testing and balancing the water, and checking the pump, filter and salt cell. It's part of our 21-point weekly program."
+        }
+      ]
+    },
+    {
+      "slug": "saginaw",
+      "city": "Saginaw",
+      "domain": "weeklypoolservicesaginaw.com",
+      "phone": "",
+      "county": "Tarrant County",
+      "mainSitePage": "https://noahspoolservice.com/weekly-pool-service-in-saginaw-tx/",
+      "nearby": [
+        "Fort Worth",
+        "Haslet",
+        "Lake Worth",
+        "Watauga"
+      ],
+      "metaDescription": "Weekly pool service in Saginaw, TX from Noah's Pool Service. Cleaning, chemistry and equipment checks every week. Quotes from satellite imagery, often same day.",
+      "intro": "Saginaw sits just north of Fort Worth, between Eagle Mountain Lake and the Alliance area, and it keeps adding neighborhoods. Noah's runs weekly pool routes across north Fort Worth, so Saginaw homeowners get a set service day every week.",
+      "body": [
+        "North Fort Worth summers are hot and windy, and both are hard on a pool. Chlorine burns off fast, and dust and grass blow in every day. We test and balance the water on every visit and clean the pool top to bottom: skimming, brushing, vacuuming and emptying baskets.",
+        "Steady weekly care also protects what you've spent on the pool. Balanced water is easier on plaster, tile and equipment, and our techs check the pump, filter and salt system each week so you hear about issues early.",
+        "Quotes are fast. We look at your pool on satellite imagery, so most Saginaw homeowners get a price the same day without scheduling a visit."
+      ],
+      "faqs": [
+        {
+          "q": "Is Saginaw in your weekly service area?",
+          "a": "Yes. Saginaw is on our north Fort Worth routes along with Haslet, Lake Worth and Watauga."
+        },
+        {
+          "q": "Can I switch to Noah's from another pool company?",
+          "a": "Yes. We'll quote from satellite imagery, check your water and equipment on the first visit, and keep you on a set weekly day from then on."
+        }
+      ]
+    }
+  ]
+}
