@@ -3,15 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Weekly Pool Service in {{city}}, TX | Noah's Pool Service</title>
+<title>Weekly Pool Service in {{city}}, TX | {{siteName}}</title>
 <meta name="description" content="{{metaDescription}}">
 <link rel="canonical" href="https://{{domain}}/">
-<meta property="og:title" content="Weekly Pool Service in {{city}}, TX | Noah's Pool Service">
+<meta property="og:title" content="Weekly Pool Service in {{city}}, TX">
 <meta property="og:description" content="{{metaDescription}}">
 <meta property="og:url" content="https://{{domain}}/">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://{{domain}}/logo-square.png">
-<link rel="icon" href="/logo-square.png">
+<meta property="og:image" content="https://{{domain}}/pool.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -22,21 +21,24 @@
 <body>
 <header class="top">
   <div class="wrap top-in">
-    <a href="{{mainSitePage}}" class="logo"><img src="/logo.png" alt="Noah's Pool Service logo" width="180" height="56"></a>
+    <a href="/" class="wordmark">{{siteName}}</a>
     <a class="btn btn-call" href="tel:{{phoneTel}}">Call {{phone}}</a>
   </div>
 </header>
 
 <main>
 <section class="hero">
-  <div class="wrap">
-    <p class="eyebrow">A Noah's Pool Service route</p>
-    <h1>Weekly Pool Service in {{city}}, TX</h1>
-    <p class="lede">{{city}} homeowners on <a href="{{mainSitePage}}">Noah's Pool Service</a> weekly routes get cleaning, water chemistry and equipment checks on a set day, every week. We quote from satellite imagery, so you can get a price today.</p>
-    <div class="cta-row">
-      <a class="btn btn-call" href="tel:{{phoneTel}}">Call {{phone}}</a>
-      <a class="btn btn-ghost" href="#quote">Get a quote</a>
+  <div class="wrap hero-in">
+    <div>
+      <p class="eyebrow">Serving {{city}}, TX</p>
+      <h1>Weekly Pool Service in {{city}}, TX</h1>
+      <p class="lede">Cleaning, water chemistry and equipment checks for {{city}} pools on a set day, every week. We quote from satellite imagery, so you can get a price today.</p>
+      <div class="cta-row">
+        <a class="btn btn-call" href="tel:{{phoneTel}}">Call {{phone}}</a>
+        <a class="btn btn-ghost" href="#quote">Get a quote</a>
+      </div>
     </div>
+    <img class="hero-img" src="/pool.jpg" alt="Clean backyard pool and spa in North Texas" width="1400" height="826">
   </div>
 </section>
 
@@ -45,25 +47,49 @@
     <div><strong>25+ years</strong><span>serving Fort Worth and the mid-cities</span></div>
     <div><strong>21-point</strong><span>weekly service program</span></div>
     <div><strong>Same-day</strong><span>quotes from satellite imagery</span></div>
-    <div><a href="{{googleReviewsUrl}}" rel="noopener" target="_blank"><strong>Google reviews</strong><span>See what customers say</span></a></div>
+    <div><strong>Algae Free</strong><span>guarantee on every plan</span></div>
   </div>
 </section>
 
-<section class="included">
+<section class="plans">
   <div class="wrap">
-    <h2>What every weekly visit includes</h2>
-    <ul class="grid">
-      <li>Skim the surface and remove debris</li>
-      <li>Brush walls, steps and tile line</li>
-      <li>Vacuum the pool floor</li>
-      <li>Empty skimmer and pump baskets</li>
-      <li>Test and balance water chemistry</li>
-      <li>Add sanitizer for the week ahead</li>
-      <li>Check pump and filter performance</li>
-      <li>Check salt cell and salt level</li>
-      <li>Flag equipment issues early</li>
-    </ul>
-    <p class="note">Plans: Chemical Only, Select and Signature, all backed by our Algae Free Guarantee. Every pool is quoted on its size and setup, so there's no one-size price. <a href="#quote">Request your quote</a>.</p>
+    <h2>Three weekly plans</h2>
+    <p class="sub">Pick how hands-off you want to be. Every pool is quoted on its size and setup.</p>
+    <div class="plan-grid">
+      <div class="plan">
+        <h3>Chemical Only</h3>
+        <p class="plan-for">You handle the cleaning. We keep the water right.</p>
+        <ul>
+          <li>Testing and balancing your chemicals</li>
+          <li>Adding the right amount of disinfectant for the next week</li>
+        </ul>
+      </div>
+      <div class="plan">
+        <h3>Select</h3>
+        <p class="plan-for">Chemistry plus the routine cleaning and equipment care.</p>
+        <ul>
+          <li>Brushing the walls and steps</li>
+          <li>Cleaning the skimmer, pump baskets, sweep bag and finger screen</li>
+          <li>Maintaining pump and filter performance</li>
+          <li>Testing and balancing the chemicals, plus disinfectant for the next week</li>
+          <li>Backwashing the filter or oxidizing cartridges</li>
+        </ul>
+      </div>
+      <div class="plan plan-top">
+        <span class="tag">Most complete</span>
+        <h3>Signature</h3>
+        <p class="plan-for">Everything in Select, plus vacuuming and netting.</p>
+        <ul>
+          <li>Vacuuming and netting the surface and floor</li>
+          <li>Brushing the walls and steps</li>
+          <li>Cleaning the skimmer, pump baskets, sweep bag and finger screen</li>
+          <li>Maintaining pump and filter performance</li>
+          <li>Testing and balancing the chemicals, plus disinfectant for the next week</li>
+          <li>Backwashing the filter or oxidizing cartridges</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note"><a href="#quote">Get a quote for your pool</a> or call <a href="tel:{{phoneTel}}">{{phone}}</a>.</p>
   </div>
 </section>
 
@@ -94,15 +120,15 @@
 
 <section class="area">
   <div class="wrap narrow">
-    <p>Also serving {{nearby}} and the rest of Fort Worth and the mid-cities. <a href="{{mainSitePage}}">See Noah's full service area</a>.</p>
+    <p>Also serving {{nearby}} and the rest of Fort Worth and the mid-cities.</p>
   </div>
 </section>
 </main>
 
 <footer class="foot">
   <div class="wrap">
-    <p>{{domain}} is operated by <a href="{{mainSitePage}}">Noah's Pool Service</a>, Southlake, TX · <a href="tel:{{phoneTel}}">{{phone}}</a></p>
-    <p class="small">© {{year}} Noah's Pool Service. <a href="https://noahspoolservice.com/privacy-policy/">Privacy policy</a></p>
+    <p><strong>{{siteName}}</strong> · Weekly pool service in {{city}}, TX · <a href="tel:{{phoneTel}}">{{phone}}</a></p>
+    <p class="small">© {{year}} {{siteName}}. <a href="/privacy.html">Privacy policy</a></p>
   </div>
 </footer>
 <a class="sticky-call" href="tel:{{phoneTel}}">Call {{phone}}</a>

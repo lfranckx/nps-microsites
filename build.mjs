@@ -14,24 +14,16 @@ const tel = (p) => "+1" + p.replace(/\D/g, "");
 const list = (a) => (a.length > 1 ? a.slice(0, -1).join(", ") + " and " + a.at(-1) : a[0] || "");
 
 function form(site) {
-  if (!S.hubspotFormId) {
-    return `    <div class="call-box"><p><strong>Call or text <a href="tel:${tel(site.phone)}">${esc(site.phone)}</a></strong></p><p>Online form coming soon.</p></div>`;
-  }
-  return `    <div id="hs-form"></div>
-    <script src="https://js.hsforms.net/forms/embed/v2.js"></script>
-    <script>
-      hbspt.forms.create({ region: "${S.hubspotRegion}", portalId: "${S.hubspotPortalId}", formId: "${S.hubspotFormId}", target: "#hs-form",
-        onFormReady: function (f) {
-          var el = (f.querySelector ? f : f[0]).querySelector('input[name="source"]');
-          if (el) el.value = "Satellite - ${esc(site.city)}";
-        } });
-    </script>`;
+  // Paste Kate's "microsites contact form" embed into shared.formHtml.
+  // {{city}} inside it is replaced per site.
+  if (S.formHtml) return S.formHtml.replace(/\{\{city\}\}/g, site.city);
+  return `    <div class="call-box"><p><strong>Call or text <a href="tel:${tel(site.phone)}">${esc(site.phone)}</a></strong></p><p>Online form coming soon.</p></div>`;
 }
 
 function reviews(site) {
   if (!site.reviews || !site.reviews.length) return "";
   const cards = site.reviews
-    .map((r) => `      <blockquote><p>${esc(r.text)}</p><cite>${esc(r.name)}, ${esc(site.city)} · Google review</cite></blockquote>`)
+    .map((r) => `      <blockquote><p>${esc(r.text)}</p><cite>${esc(r.name)} · Google review</cite></blockquote>`)
     .join("\n");
   return `<section class="reviews"><div class="wrap"><h2>What ${esc(site.city)} customers say</h2><div class="cards">\n${cards}\n</div></div></section>`;
 }
@@ -50,15 +42,12 @@ function schema(site) {
       {
         "@type": "LocalBusiness",
         "@id": url + "#business",
-        name: `Noah's Pool Service - ${site.city}`,
+        name: site.siteName,
         url,
         telephone: tel(site.phone),
-        image: url + "logo-square.png",
+        image: url + "pool.jpg",
         priceRange: "Quoted per pool",
-        address: { "@type": "PostalAddress", addressLocality: S.address.locality, addressRegion: S.address.region, addressCountry: S.address.country },
         areaServed: { "@type": "City", name: `${site.city}, TX` },
-        parentOrganization: { "@type": "Organization", name: S.brand, url: S.mainSite + "/" },
-        sameAs: [S.mainSite + "/"],
       },
       {
         "@type": "Service",
@@ -74,6 +63,18 @@ function schema(site) {
   });
 }
 
+function privacy(site) {
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Privacy policy | ${esc(site.siteName)}</title><link rel="stylesheet" href="/styles.css"></head><body><main><section><div class="wrap narrow">
+<h1>Privacy policy</h1>
+<p>${esc(site.siteName)} collects the details you send through our quote form or give us by phone (name, phone, email, pool address and pool details) so we can quote and schedule pool service.</p>
+<p>If you agree to receive text messages, we use your number to send quote and service updates. Message and data rates may apply. Reply STOP to opt out at any time.</p>
+<p>We don't sell your information. We share it only with the service providers that help us run our business, such as our CRM and phone systems.</p>
+<p>Questions or requests to delete your information: call <a href="tel:${tel(site.phone)}">${esc(site.phone)}</a>.</p>
+<p><a href="/">Back to ${esc(site.siteName)}</a></p>
+</div></section></main></body></html>
+`;
+}
+
 const year = new Date().getFullYear();
 const out = path.join(root, "sites");
 fs.rmSync(out, { recursive: true, force: true });
@@ -84,10 +85,9 @@ for (const site of data.sites) {
     city: esc(site.city),
     domain: esc(site.domain),
     metaDescription: esc(site.metaDescription),
-    mainSitePage: site.mainSitePage,
+    siteName: esc(site.siteName),
     phone: esc(site.phone),
     phoneTel: tel(site.phone),
-    googleReviewsUrl: S.googleReviewsUrl,
     intro: esc(site.intro),
     body: site.body.map((p) => `    <p>${esc(p)}</p>`).join("\n"),
     faqs: site.faqs.map((f) => `    <details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join("\n"),
@@ -103,8 +103,8 @@ for (const site of data.sites) {
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, "index.html"), html);
   fs.writeFileSync(path.join(dir, "styles.css"), css);
-  fs.copyFileSync(path.join(root, "assets/logo.png"), path.join(dir, "logo.png"));
-  fs.copyFileSync(path.join(root, "assets/logo-square.png"), path.join(dir, "logo-square.png"));
+  fs.copyFileSync(path.join(root, S.heroImage), path.join(dir, "pool.jpg"));
+  fs.writeFileSync(path.join(dir, "privacy.html"), privacy(site));
   fs.writeFileSync(path.join(dir, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: https://${site.domain}/sitemap.xml\n`);
   fs.writeFileSync(
     path.join(dir, "sitemap.xml"),

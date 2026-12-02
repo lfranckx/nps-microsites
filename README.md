@@ -1,6 +1,6 @@
 # NPS microsites
 
-Seven one-page, Noah's-branded city sites. One template, one data file, seven static outputs. No framework, no dependencies.
+Seven one-page city sites for weekly pool service. One template, one data file, seven static outputs. No framework, no dependencies.
 
 | City | Domain | Folder |
 |---|---|---|
@@ -35,8 +35,11 @@ One GitHub repo, seven Vercel projects:
 - `sites[].reviews`: 3–5 **real** Google reviews from that city, each as `{ "name": "...", "text": "..." }`. The section stays hidden until reviews are added. Never write placeholder reviews.
 - Read every city's copy. It was drafted on Nov 30 and needs a local check by the NPS team, especially Burleson and Midlothian.
 
-## Rules
+## Rules (updated Dec 1 after the Lachlan/Katie call)
 
-- No prices anywhere. Every pool is quoted individually.
-- Links go one way only: satellite → noahspoolservice.com. The main site doesn't link to the satellites.
+- No Noah's name, logo or links on the microsites, and nothing on them links to noahspoolservice.com. Each site stands on its own as "<City> Weekly Pool Service".
+- No prices. The three plan cards list what's included in Chemical Only, Select and Signature.
+- Form: Katie's HubSpot "microsites contact form" (its own campaign, reCAPTCHA on, no "how did you hear about us" or "who referred you"). Paste the embed into `shared.formHtml`.
+- Phone: one static CallRail number per site in `sites[].phone`.
+- Reviews: only real 5-star Google reviews that don't name the company.
 - Don't build in Gabe's cities (Arlington, Bedford, Benbrook, Carrollton, Colleyville, Euless, Fort Worth, Grand Prairie, Grapevine, Keller, Mansfield, NRH, Pantego, Roanoke, Southlake, Westlake) or in Flower Mound.
