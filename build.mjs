@@ -24,9 +24,36 @@ function reviews(site) {
   const list = site.reviews && site.reviews.length ? site.reviews : S.reviews || [];
   if (!list.length) return "";
   const cards = list
-    .map((r) => `      <blockquote><p class="stars" aria-label="5 out of 5 stars">★★★★★</p><p>${esc(r.text)}</p><cite>${esc(r.name)} · Google review</cite></blockquote>`)
+    .map((r) => `        <blockquote class="slide"><p class="stars" aria-label="5 out of 5 stars">★★★★★</p><p>${esc(r.text)}</p><cite>${esc(r.name)} · Google review</cite></blockquote>`)
     .join("\n");
-  return `<section class="reviews"><div class="wrap"><h2>What customers say</h2><div class="cards">\n${cards}\n</div></div></section>`;
+  return `<section class="reviews"><div class="wrap">
+    <div class="rev-head"><h2>What customers say</h2>
+      <div class="rev-nav"><button class="rev-btn" type="button" data-dir="-1" aria-label="Previous reviews">&#8592;</button><button class="rev-btn" type="button" data-dir="1" aria-label="Next reviews">&#8594;</button></div>
+    </div>
+    <div class="cards" aria-live="polite">
+${cards}
+    </div>
+    <p class="rev-count" aria-hidden="true"></p>
+  </div>
+  <script>
+  (function () {
+    var root = document.currentScript.parentNode;
+    var slides = root.querySelectorAll(".slide"), count = root.querySelector(".rev-count"), page = 0, last = 0;
+    function per() { return window.matchMedia("(max-width:760px)").matches ? 1 : 3; }
+    function show() {
+      var n = per(), pages = Math.ceil(slides.length / n);
+      if (last && last !== n) page = Math.floor((page * last) / n);
+      last = n;
+      page = (page + pages) % pages;
+      for (var i = 0; i < slides.length; i++) slides[i].hidden = Math.floor(i / n) !== page;
+      count.textContent = (page + 1) + " / " + pages;
+    }
+    root.querySelectorAll(".rev-btn").forEach(function (b) { b.addEventListener("click", function () { page += +b.dataset.dir; show(); }); });
+    window.addEventListener("resize", show);
+    show();
+  })();
+  </script>
+</section>`;
 }
 
 function ga4() {
@@ -78,10 +105,19 @@ function privacy(site) {
 
 const year = new Date().getFullYear();
 const out = path.join(root, "sites");
-fs.rmSync(out, { recursive: true, force: true });
+// Files are overwritten in place (no delete), so removed sites must be deleted by hand.
 
+const topic = (q) => (q.match(/cost|differen|salt|winter|home|quote|switch|travel|new|included|really cover|service pools|in your|your weekly/i) || [q])[0].toLowerCase();
 for (const site of data.sites) {
   site.phone = site.phone || S.defaultPhone;
+  const fill = (t) => t.replace(/\{city\}/g, site.city).replace(/\{phone\}/g, site.phone);
+  const seen = new Set(site.faqs.map((f) => topic(f.q)));
+  for (const f of S.faqs || []) {
+    const k = topic(f.q);
+    if (seen.has(k)) continue;
+    seen.add(k);
+    site.faqs.push({ q: fill(f.q), a: fill(f.a) });
+  }
   const vars = {
     city: esc(site.city),
     domain: esc(site.domain),

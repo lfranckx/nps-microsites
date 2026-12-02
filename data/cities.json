@@ -56,6 +56,28 @@
         "name": "anastasia mahelona",
         "text": "Andrew has been doing a fantastic job keeping our pool pristine this season, appreciate his hard work"
       }
+    ],
+    "faqs": [
+      {
+        "q": "How much does weekly pool service cost in {city}?",
+        "a": "It depends on your pool. Every pool is quoted individually based on its size, features and condition, and on the plan you choose. We review your pool on satellite imagery, so most {city} homeowners get a quote the same day. Call {phone} or send the form."
+      },
+      {
+        "q": "What's the difference between Chemical Only, Select and Signature?",
+        "a": "Chemical Only covers testing and balancing your water and adding disinfectant for the week, and you handle the cleaning. Select adds brushing, cleaning the skimmer and pump baskets, pump and filter care, and backwashing the filter or oxidizing cartridges. Signature includes everything in Select plus vacuuming and netting the surface and floor."
+      },
+      {
+        "q": "Do you take care of saltwater pools?",
+        "a": "Yes. We check salt levels and the salt cell on our weekly visits and keep the water balanced so the cell lasts longer. Saltwater pools still need chemistry and cleaning every week."
+      },
+      {
+        "q": "What happens to service in winter?",
+        "a": "Pools still need care in winter, but less of it. We offer a bi-weekly winter option from December through February, then go back to weekly when the weather warms up."
+      },
+      {
+        "q": "Do I need to be home for weekly service?",
+        "a": "No. Our techs only need gate access. Your pool gets serviced on the same day every week whether you're home or not."
+      }
     ]
   },
   "sites": [
