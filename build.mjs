@@ -21,7 +21,10 @@ function form(site) {
 }
 
 function reviews(site) {
-  if (!site.reviews || !site.reviews.length) return "";
+  if (!site.reviews || !site.reviews.length) {
+    if (!S.reviewsWidgetHtml) return "";
+    return `<section class="reviews"><div class="wrap"><h2>What customers say</h2>\n${S.reviewsWidgetHtml}\n</div></section>`;
+  }
   const cards = site.reviews
     .map((r) => `      <blockquote><p>${esc(r.text)}</p><cite>${esc(r.name)} · Google review</cite></blockquote>`)
     .join("\n");
