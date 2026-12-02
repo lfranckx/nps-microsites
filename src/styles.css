@@ -1,3 +1,4 @@
+html{scroll-behavior:smooth;scroll-padding-top:80px}
 :root{--navy:#4d5a9e;--navy-d:#2f3a70;--sky:#32cdfc;--sky-l:#e8f8fe;--ink:#1f2433;--mute:#5b6275;--line:#e3e6ef;--bg:#fff}
 *{box-sizing:border-box}
 body{margin:0;font-family:Poppins,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;font-size:17px}
@@ -72,4 +73,27 @@ section{padding:56px 0}
   .grid,.reviews .cards,.plan-grid,.hero-in{grid-template-columns:1fr}
   .top .btn-call{display:none}
   .sticky-call{display:block;position:fixed;left:12px;right:12px;bottom:12px;background:var(--navy);color:#fff;text-align:center;font-weight:600;padding:14px;border-radius:999px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.2);z-index:10}
+}
+
+/* Review slider animation */
+.reviews .cards{overflow:hidden}
+.cards.in-next .slide:not([hidden]){animation:revInNext .45s cubic-bezier(.22,.61,.36,1) both}
+.cards.in-prev .slide:not([hidden]){animation:revInPrev .45s cubic-bezier(.22,.61,.36,1) both}
+.cards .slide:not([hidden]):nth-child(3n+2){animation-delay:.06s}
+.cards .slide:not([hidden]):nth-child(3n){animation-delay:.12s}
+@keyframes revInNext{from{opacity:0;transform:translateX(40px)}to{opacity:1;transform:none}}
+@keyframes revInPrev{from{opacity:0;transform:translateX(-40px)}to{opacity:1;transform:none}}
+.rev-btn{transition:background .2s,color .2s,transform .15s}
+.rev-btn:active{transform:scale(.92)}
+
+/* Arriving at the quote form */
+.btn{transition:filter .15s,transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(47,58,112,.25)}
+#quote:target .wrap{animation:quoteGlow 1.6s ease .4s}
+@keyframes quoteGlow{0%{box-shadow:0 0 0 0 rgba(50,205,252,0)}30%{box-shadow:0 0 0 10px rgba(50,205,252,.35)}100%{box-shadow:0 0 0 0 rgba(50,205,252,0)}}
+#quote .wrap{border-radius:16px}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .cards .slide,#quote .wrap,.btn,.rev-btn{animation:none!important;transition:none!important}
 }

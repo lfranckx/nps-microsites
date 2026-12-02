@@ -48,7 +48,17 @@ ${cards}
       for (var i = 0; i < slides.length; i++) slides[i].hidden = Math.floor(i / n) !== page;
       count.textContent = (page + 1) + " / " + pages;
     }
-    root.querySelectorAll(".rev-btn").forEach(function (b) { b.addEventListener("click", function () { page += +b.dataset.dir; show(); }); });
+    var cardsEl = root.querySelector(".cards");
+    root.querySelectorAll(".rev-btn").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var dir = +b.dataset.dir;
+        page += dir;
+        show();
+        cardsEl.classList.remove("in-next", "in-prev");
+        void cardsEl.offsetWidth;
+        cardsEl.classList.add(dir > 0 ? "in-next" : "in-prev");
+      });
+    });
     window.addEventListener("resize", show);
     show();
   })();
