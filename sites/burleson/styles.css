@@ -46,6 +46,8 @@ section{padding:56px 0}
 .local{background:#fafbfe}
 .reviews .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .reviews blockquote{margin:0;background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px}
+.reviews .stars{color:#f5b301;letter-spacing:2px;margin:0 0 6px}
+.reviews blockquote p{margin:0 0 8px}
 .reviews cite{display:block;margin-top:8px;color:var(--mute);font-style:normal;font-size:.9rem}
 .faq details{border-bottom:1px solid var(--line);padding:14px 0}
 .faq summary{font-weight:600;cursor:pointer;color:var(--navy-d)}

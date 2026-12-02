@@ -21,14 +21,12 @@ function form(site) {
 }
 
 function reviews(site) {
-  if (!site.reviews || !site.reviews.length) {
-    if (!S.reviewsWidgetHtml) return "";
-    return `<section class="reviews"><div class="wrap"><h2>What customers say</h2>\n${S.reviewsWidgetHtml}\n</div></section>`;
-  }
-  const cards = site.reviews
-    .map((r) => `      <blockquote><p>${esc(r.text)}</p><cite>${esc(r.name)} · Google review</cite></blockquote>`)
+  const list = site.reviews && site.reviews.length ? site.reviews : S.reviews || [];
+  if (!list.length) return "";
+  const cards = list
+    .map((r) => `      <blockquote><p class="stars" aria-label="5 out of 5 stars">★★★★★</p><p>${esc(r.text)}</p><cite>${esc(r.name)} · Google review</cite></blockquote>`)
     .join("\n");
-  return `<section class="reviews"><div class="wrap"><h2>What ${esc(site.city)} customers say</h2><div class="cards">\n${cards}\n</div></div></section>`;
+  return `<section class="reviews"><div class="wrap"><h2>What customers say</h2><div class="cards">\n${cards}\n</div></div></section>`;
 }
 
 function ga4() {
