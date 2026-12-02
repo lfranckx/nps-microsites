@@ -43,3 +43,4 @@ One GitHub repo, seven Vercel projects:
 - Phone: one static CallRail number per site in `sites[].phone`.
 - Reviews: only real 5-star Google reviews that don't name the company.
 - Don't build in Gabe's cities (Arlington, Bedford, Benbrook, Carrollton, Colleyville, Euless, Fort Worth, Grand Prairie, Grapevine, Keller, Mansfield, NRH, Pantego, Roanoke, Southlake, Westlake) or in Flower Mound.
+# nps-microsites
