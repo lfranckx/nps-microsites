@@ -41,6 +41,7 @@ One GitHub repo, seven Vercel projects:
 - No prices. The three plan cards list what's included in Chemical Only, Select and Signature.
 - Form: Katie's HubSpot "microsites contact form" (its own campaign, reCAPTCHA on, no "how did you hear about us" or "who referred you"). Paste the embed into `shared.formHtml`.
 - Phone: one static CallRail number per site in `sites[].phone`.
-- Reviews: only real 5-star Google reviews that don't name the company.
+- Reviews: six real 5-star Google reviews that don't name the company, written into `shared.reviews`. No Trustindex widget.
+- No SMS: we don't text these leads, so no SMS consent line on the form or in the privacy page.
 - Don't build in Gabe's cities (Arlington, Bedford, Benbrook, Carrollton, Colleyville, Euless, Fort Worth, Grand Prairie, Grapevine, Keller, Mansfield, NRH, Pantego, Roanoke, Southlake, Westlake) or in Flower Mound.
 # nps-microsites

@@ -9,10 +9,6 @@
     "heroImage": "assets/pool.jpg",
     "reviews": [
       {
-        "name": "James Mace",
-        "text": "Outstanding company. My pool has never looked so good. Melvin takes great care of my pool needs."
-      },
-      {
         "name": "Heather Smith",
         "text": "Really courteous on the phone and timely service with cleanings. My biggest regret was that I didn’t start using the service to maintain my pool sooner."
       },
@@ -21,24 +17,8 @@
         "text": "I feel like I won the lottery having Andrew as our technician. Our pool is hard to keep up with due to being surrounded by trees, plus we’re getting older. Andrew has done a fantastic job keeping our pool clean and in great shape. The communication with the office has been fantastic as well."
       },
       {
-        "name": "Ronald Hennessey",
-        "text": "Christian has been our pool tech for sometime now and he does a great job in keep our pool maintained every week. He answers our questions and is courteous and professional."
-      },
-      {
         "name": "Alex Howe",
         "text": "Awesome Company! Very professional and fairly priced. They do everything necessary to keep your pool clean and functional. Definitely recommend for anyone with a pool."
-      },
-      {
-        "name": "S",
-        "text": "I am so pleased with my Pool Guy Chris!!! I love the pride he has in the company!! He does both mine and my neighbors and both our pools are crystal clear!!!"
-      },
-      {
-        "name": "J Price",
-        "text": "Matt is an awesome asset you guys have. Hot, freezing cold, anytime, he's always our here with a smile. Enjoy seeing him when he comes out. Has kept the pool in tip-top shape. Highly recommend"
-      },
-      {
-        "name": "Rebecca Litz",
-        "text": "Andrew has been doing an AMAZING job taking care of our pool. The water is so sparkly and has never looked better. I highly recommend this company."
       },
       {
         "name": "Colby Shannon",
@@ -51,10 +31,6 @@
       {
         "name": "Paula Guilliams",
         "text": "Have had nothing but outstanding service - phone interactions as well as pool techs. I am pleased with pool tech Jesse & his diligence in addressing any questions I have."
-      },
-      {
-        "name": "anastasia mahelona",
-        "text": "Andrew has been doing a fantastic job keeping our pool pristine this season, appreciate his hard work"
       }
     ],
     "faqs": [

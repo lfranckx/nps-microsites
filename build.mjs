@@ -17,7 +17,7 @@ function form(site) {
   // Paste Kate's "microsites contact form" embed into shared.formHtml.
   // {{city}} inside it is replaced per site.
   if (S.formHtml) return S.formHtml.replace(/\{\{city\}\}/g, site.city);
-  return `    <div class="call-box"><p><strong>Call or text <a href="tel:${tel(site.phone)}">${esc(site.phone)}</a></strong></p><p>Online form coming soon.</p></div>`;
+  return `    <div class="call-box"><p><strong>Call <a href="tel:${tel(site.phone)}">${esc(site.phone)}</a></strong></p><p>Online form coming soon.</p></div>`;
 }
 
 function reviews(site) {
@@ -105,7 +105,6 @@ function privacy(site) {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Privacy policy | ${esc(site.siteName)}</title><link rel="stylesheet" href="/styles.css"></head><body><main><section><div class="wrap narrow">
 <h1>Privacy policy</h1>
 <p>${esc(site.siteName)} collects the details you send through our quote form or give us by phone (name, phone, email, pool address and pool details) so we can quote and schedule pool service.</p>
-<p>If you agree to receive text messages, we use your number to send quote and service updates. Message and data rates may apply. Reply STOP to opt out at any time.</p>
 <p>We don't sell your information. We share it only with the service providers that help us run our business, such as our CRM and phone systems.</p>
 <p>Questions or requests to delete your information: call <a href="tel:${tel(site.phone)}">${esc(site.phone)}</a>.</p>
 <p><a href="/">Back to ${esc(site.siteName)}</a></p>
