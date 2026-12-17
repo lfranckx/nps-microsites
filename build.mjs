@@ -66,7 +66,7 @@ ${cards}
 </section>`;
 }
 
-// Google tag for the GA4 property "NPS Microsites" (one web stream for all 7 sites).
+// Google tag for the GA4 property "NPS Microsites": one web stream per site, each with its own tag ID in sites[].googleTagId.
 // This is Google's own install snippet from GA4 > Data streams > View tag instructions > Install manually.
 function gtm(site) {
   const id = site.googleTagId || S.googleTagId;

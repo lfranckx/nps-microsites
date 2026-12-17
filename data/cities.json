@@ -5,7 +5,6 @@
     "hubspotRegion": "na2",
     "hubspotFormId": "6b6270de-ebb9-4f42-8f95-442e7a499623",
     "ga4Id": "",
-    "googleTagId": "GTM-5DF9TGRT",
     "formHtml": "    <script src=\"https://js-na2.hsforms.net/forms/embed/243989537.js\" defer></script>\n    <div class=\"hs-form-frame\" data-region=\"na2\" data-form-id=\"6b6270de-ebb9-4f42-8f95-442e7a499623\" data-portal-id=\"243989537\"></div>",
     "heroImage": "assets/pool.jpg",
     "reviews": [
@@ -88,7 +87,8 @@
         }
       ],
       "siteName": "Hurst Weekly Pool Service",
-      "reviews": []
+      "reviews": [],
+      "googleTagId": "GTM-5DF9TGRT"
     },
     {
       "slug": "trophy-club",
@@ -120,7 +120,8 @@
         }
       ],
       "siteName": "Trophy Club Weekly Pool Service",
-      "reviews": []
+      "reviews": [],
+      "googleTagId": "GTM-K78KZC6M"
     },
     {
       "slug": "haslet",
@@ -152,7 +153,8 @@
         }
       ],
       "siteName": "Haslet Weekly Pool Service",
-      "reviews": []
+      "reviews": [],
+      "googleTagId": "GTM-MHJNKXKL"
     },
     {
       "slug": "kennedale",
@@ -184,7 +186,8 @@
         }
       ],
       "siteName": "Kennedale Weekly Pool Service",
-      "reviews": []
+      "reviews": [],
+      "googleTagId": "GTM-T8XX7LWJ"
     },
     {
       "slug": "burleson",
@@ -215,7 +218,8 @@
         }
       ],
       "siteName": "Burleson Weekly Pool Service",
-      "reviews": []
+      "reviews": [],
+      "googleTagId": "GTM-57VSS3SD"
     },
     {
       "slug": "midlothian",
@@ -246,7 +250,8 @@
         }
       ],
       "siteName": "Midlothian Weekly Pool Service",
-      "reviews": []
+      "reviews": [],
+      "googleTagId": "GTM-NJ7RVT42"
     },
     {
       "slug": "saginaw",
@@ -278,7 +283,8 @@
         }
       ],
       "siteName": "Saginaw Weekly Pool Service",
-      "reviews": []
+      "reviews": [],
+      "googleTagId": "GTM-5KRNJN4H"
     }
   ]
 }
