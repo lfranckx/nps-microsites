@@ -66,16 +66,18 @@ ${cards}
 </section>`;
 }
 
+// Google tag for the GA4 property "NPS Microsites" (one web stream for all 7 sites).
+// This is Google's own install snippet from GA4 > Data streams > View tag instructions > Install manually.
 function gtm(site) {
-  if (!site.gtmId) return "";
-  return `<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${site.gtmId}');</script>
-<!-- End Google Tag Manager -->`;
-}
-
-function gtmBody(site) {
-  if (!site.gtmId) return "";
-  return `<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=${site.gtmId}" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>`;
+  const id = site.googleTagId || S.googleTagId;
+  if (!id) return "";
+  return `<!-- Google tag -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=${id}"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>`;
 }
 
 function ga4() {
@@ -154,7 +156,6 @@ for (const site of data.sites) {
     form: form(site),
     ga4: ga4(),
     gtm: gtm(site),
-    gtmBody: gtmBody(site),
     schema: schema(site),
     year,
   };

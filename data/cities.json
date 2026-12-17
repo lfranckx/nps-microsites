@@ -5,6 +5,7 @@
     "hubspotRegion": "na2",
     "hubspotFormId": "6b6270de-ebb9-4f42-8f95-442e7a499623",
     "ga4Id": "",
+    "googleTagId": "GTM-5DF9TGRT",
     "formHtml": "    <script src=\"https://js-na2.hsforms.net/forms/embed/243989537.js\" defer></script>\n    <div class=\"hs-form-frame\" data-region=\"na2\" data-form-id=\"6b6270de-ebb9-4f42-8f95-442e7a499623\" data-portal-id=\"243989537\"></div>",
     "heroImage": "assets/pool.jpg",
     "reviews": [
@@ -87,8 +88,7 @@
         }
       ],
       "siteName": "Hurst Weekly Pool Service",
-      "reviews": [],
-      "gtmId": "GTM-5DF9TGRT"
+      "reviews": []
     },
     {
       "slug": "trophy-club",
